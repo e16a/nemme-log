@@ -1,2 +1,3 @@
-# nemme-log
-Nemme Memory Architecture · From Experience to Being
+# Nemme Architecture Log
+
+GitHub Pages source for *From Experience to Being*. The published chapters are reading copies. Drafts are maintained outside this repository.

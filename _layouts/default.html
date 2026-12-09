@@ -1,0 +1,5 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="dark"><meta name="theme-color" content="#211a15"><title>{{ page.title | escape }}{% unless page.url == "/" %} · Nemme Architecture Log{% endunless %}</title><meta name="description" content="Nemme Memory Architecture · From Experience to Being"><link rel="stylesheet" href="{{ '/style.css' | relative_url }}"></head>
+<body><header><nav class="bar" aria-label="站点导航"><a class="brand" href="{{ '/' | relative_url }}">Nemme Architecture Log</a><a href="{{ '/#log' | relative_url }}">更新日志</a></nav></header>
+<main>{% if page.url == "/" %}{{ content }}{% else %}<article>{{ content }}<a class="home-link" href="{{ '/#contents' | relative_url }}">← 返回章节目录</a></article>{% endif %}</main>
+<footer>From Experience to Being · 写作中，章节会随思考继续修订。</footer></body></html>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="300" viewBox="0 0 780 300" role="img" aria-labelledby="title desc">
+<title id="title">Library 与 Ocean 的双向交换</title>
+<desc id="desc">暖金路线由 Library 出发，依次经过实践、实际经历、准入压力和准入，进入 Ocean。青铜绿路线由 Ocean 出发，经过选择经历、整理与验证，形成可用的结构知识并回到 Library。</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#292622"/><stop offset="1" stop-color="#222724"/></linearGradient>
+ <radialGradient id="amber"><stop stop-color="#b38860" stop-opacity=".19"/><stop offset="1" stop-color="#b38860" stop-opacity="0"/></radialGradient>
+ <radialGradient id="teal"><stop stop-color="#82ab99" stop-opacity=".21"/><stop offset="1" stop-color="#82ab99" stop-opacity="0"/></radialGradient>
+ <marker id="go" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1L6 4L1 7" fill="none" stroke="#cdab7c" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker>
+ <marker id="back" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1L6 4L1 7" fill="none" stroke="#91b1a2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<rect x="1" y="1" width="778" height="298" rx="18" fill="url(#bg)" stroke="#574b3e"/>
+<ellipse cx="111" cy="148" rx="112" ry="107" fill="url(#amber)"/>
+<ellipse cx="676" cy="153" rx="103" ry="113" fill="url(#teal)"/>
+<g fill="none" stroke="#7ea294" opacity=".24" stroke-width="1">
+ <path d="M624 83c28-16 60-13 104 3m-110 8c34-6 72-4 115 10m-111 100c26 12 60 15 98 3m-88 6c28 17 61 14 96 6"/>
+ <path d="M633 225c26 13 54 13 78 7m-77-156c24-13 54-14 76-5"/>
+</g>
+<g fill="none" stroke="#a78966" opacity=".35" stroke-width="1">
+ <path d="M59 82a78 78 0 0 1 101 0m-106 125a78 78 0 0 0 110 0"/>
+ <path d="M61 75l-6-5m115 9 5-6M43 198l-7 4m126 11 5 6"/>
+</g>
+<path d="M167 118C189 114 196 89 226 89H550C579 89 592 112 613 119" fill="none" stroke="#cdab7c" stroke-width="1.65" marker-end="url(#go)"/>
+<path d="M613 183C590 191 578 222 547 222H234C206 222 191 192 167 186" fill="none" stroke="#91b1a2" stroke-width="1.65" marker-end="url(#back)"/>
+<g fill="#302b25" stroke="#d0aa77" stroke-width="1.5">
+ <circle cx="238" cy="89" r="4"/><circle cx="335" cy="89" r="4"/><circle cx="430" cy="89" r="4"/>
+ <path d="M527 82l7 7-7 7-7-7z"/>
+</g>
+<g fill="#28312c" stroke="#91b1a2" stroke-width="1.5"><circle cx="445" cy="222" r="4"/><circle cx="325" cy="222" r="4"/></g>
+<g transform="translate(82 108)" fill="none" stroke="#d4b68b" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M25 14c-6-5-14-6-22-5v31c9-1 16 0 22 5 6-5 13-6 22-5V9c-8-1-16 0-22 5Z"/><path d="M25 15v28M8 16c4 0 8 1 12 3m-12 5c4 0 8 1 12 3m-12 5c4 0 8 1 12 3m10-16c4-2 8-3 12-3m-12 11c4-2 8-3 12-3m-12 11c4-2 8-3 12-3"/>
+ <path d="M0 13v31c9-1 18 0 25 4 7-4 16-5 25-4V13"/>
+</g>
+<g transform="translate(647 121)" fill="none" stroke="#93b9a7" stroke-width="1.6" stroke-linecap="round">
+ <path d="M4 13c6 0 8-8 15-8 7 0 9 8 16 8s9-8 16-8 9 8 16 8M0 24c8 0 11-7 19-7 7 0 9 7 16 7s9-7 16-7 10 7 18 7M7 34c5 0 7-6 12-6 7 0 9 6 16 6s9-6 16-6 8 6 13 6"/>
+</g>
+<g font-family="Georgia, serif" fill="#e1cfb1" font-size="21" text-anchor="middle">
+ <text x="107" y="181">Library</text><text x="681" y="181">Ocean</text>
+</g>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" text-anchor="middle">
+ <g font-size="15" fill="#b9b1a2"><text x="107" y="203">结构知识</text><text x="681" y="203">存在知识</text></g>
+ <g font-size="15" fill="#dac29d"><text x="238" y="72">实践</text><text x="335" y="72">实际经历</text><text x="430" y="72">准入压力</text><text x="527" y="72">准入</text></g>
+ <g font-size="15" fill="#b1c9bc"><text x="445" y="247">选择经历</text><text x="325" y="247">整理与验证</text></g>
+ <text x="390" y="155" fill="#b6a58d" font-size="12" letter-spacing="3">知识交换</text>
+</g>
+</svg>

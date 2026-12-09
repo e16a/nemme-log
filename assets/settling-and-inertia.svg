@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="320" viewBox="0 0 780 320" role="img" aria-labelledby="title"><title id="title">沉淀状态和结构改变阻力</title><defs><linearGradient id="slate" x2="1" y2="1"><stop stop-color="#292622"/><stop offset="1" stop-color="#222724"/></linearGradient><radialGradient id="halo"><stop stop-color="#b38860" stop-opacity=".22"/><stop offset="1" stop-color="#b38860" stop-opacity="0"/></radialGradient></defs><rect x="1" y="1" width="778" height="318" rx="18" fill="url(#slate)" stroke="#574b3e"/>
+ <text x="42" y="39" fill="#E2CEAF" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" text-anchor="start">沉淀和惯性</text>
+ <path d="M390 60v191" stroke="#6E5B45" stroke-opacity=".51"/>
+ <g transform="translate(42 0)">
+ <text x="0" y="72" fill="#CBB69B" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="15" text-anchor="start">高浮力 · 沉淀门槛高</text>
+ <rect x="0" y="92" width="328" height="129" rx="10" fill="#26302D" fill-opacity=".72" stroke="#49544B"/>
+ <path d="M9 112Q33 105 53 112T98 112T143 112T188 112T233 112T278 112T319 112" fill="none" stroke="#819B8C" stroke-opacity=".42" stroke-width="1.2"/>
+ <path d="M1 193Q45 194 83 186T160 187T235 187T327 185V210Q327 220 317 220H11Q1 220 1 210Z" fill="#43382B"/>
+ <path d="M10 207Q55 206 112 200T223 200T317 199" fill="none" stroke="#8F7253" stroke-opacity=".47"/>
+ <circle cx="67" cy="149" r="13" fill="#AD8860" stroke="#D6B483"/>
+ <circle cx="67" cy="149" r="20" fill="none" stroke="#D6B483" stroke-opacity=".48"/>
+ <text x="103" y="155" fill="#E0CCAE" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17" text-anchor="start">仍在漂浮</text>
+ <text x="0" y="250" fill="#D7C2A4" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" text-anchor="start">重力较大，惯性也较大</text>
+ </g><g transform="translate(410 0)">
+ <text x="0" y="72" fill="#CBB69B" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="15" text-anchor="start">低浮力 · 沉淀门槛低</text>
+ <rect x="0" y="92" width="328" height="129" rx="10" fill="#26302D" fill-opacity=".72" stroke="#49544B"/>
+ <path d="M9 112Q33 105 53 112T98 112T143 112T188 112T233 112T278 112T319 112" fill="none" stroke="#819B8C" stroke-opacity=".42" stroke-width="1.2"/>
+ <path d="M1 193Q45 194 83 186T160 187T235 187T327 185V210Q327 220 317 220H11Q1 220 1 210Z" fill="#43382B"/>
+ <path d="M10 207Q55 206 112 200T223 200T317 199" fill="none" stroke="#8F7253" stroke-opacity=".47"/>
+ <circle cx="67" cy="188" r="8" fill="#A3AF8B" stroke="#C5CCAB"/>
+ 
+ <text x="103" y="191" fill="#E0CCAE" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17" text-anchor="start">已到海床</text>
+ <text x="0" y="250" fill="#D7C2A4" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" text-anchor="start">重力较小，惯性也较小</text>
+ </g>
+ <path d="M42 274h696" stroke="#655A4A" opacity=".6"/>
+ <text x="390" y="300" fill="#B9AD99" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="15" text-anchor="middle">能否沉淀，看重力是否跨过浮力门槛；结构难不难改，看惯性。</text>
+</svg>

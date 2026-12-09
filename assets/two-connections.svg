@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="316" viewBox="0 0 780 316" role="img" aria-labelledby="title"><title id="title">SOUL 与节点的联结、以及节点间的关联</title><defs><linearGradient id="slate" x2="1" y2="1"><stop stop-color="#292622"/><stop offset="1" stop-color="#222724"/></linearGradient><radialGradient id="halo"><stop stop-color="#b38860" stop-opacity=".22"/><stop offset="1" stop-color="#b38860" stop-opacity="0"/></radialGradient></defs><rect x="1" y="1" width="778" height="314" rx="18" fill="url(#slate)" stroke="#574b3e"/>
+ <ellipse cx="153" cy="142" rx="131" ry="113" fill="url(#halo)"/>
+ <g fill="none" stroke="#C9A677" stroke-width="1.7"><path d="M209 129Q320 81 475 82"/><path d="M209 157Q320 208 475 209"/></g>
+ <path d="M492 101V191" fill="none" stroke="#96B1A2" stroke-width="1.7" stroke-dasharray="5 6"/>
+ <g fill="#382F27" stroke="#C9A677"><circle cx="153" cy="143" r="52" stroke-opacity=".72"/><circle cx="153" cy="143" r="61" fill="none" stroke-opacity=".28"/><circle cx="492" cy="82" r="15"/><circle cx="492" cy="209" r="15"/></g>
+ <path d="M486 76h12v12h-12z" fill="#D1AE80"/><circle cx="492" cy="209" r="6" fill="#D1AE80"/>
+ <text x="153" y="151" fill="#E8D0AA" font-family="Georgia, serif" font-size="24" text-anchor="middle" letter-spacing="2">SOUL</text>
+ <text x="526" y="81" fill="#E1CFB1" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" text-anchor="start">认识 Ava</text><text x="527" y="104" fill="#A99D8E" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" text-anchor="start">事件节点</text>
+ <text x="526" y="207" fill="#E1CFB1" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" text-anchor="start">Ava</text><text x="527" y="230" fill="#A99D8E" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" text-anchor="start">实体节点</text>
+ <path d="M47 258H733" stroke="#655A4A" opacity=".6"/>
+ <path d="M58 284h36" stroke="#C9A677" stroke-width="1.7"/><path d="M401 284h36" stroke="#96B1A2" stroke-width="1.7" stroke-dasharray="5 6"/>
+ <text x="105" y="290" fill="#D0B996" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="15" text-anchor="start">SOUL 与各节点的直接联结</text><text x="448" y="290" fill="#B2C7BB" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="15" text-anchor="start">两个节点之间的关联</text>
+</svg>
