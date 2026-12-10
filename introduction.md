@@ -83,6 +83,7 @@ Together, these concepts establish the starting point for examining a central qu
 这一部分解释海洋如何真正塑造 Nemme。
 
 - [Chapter 10 — Birth, Capability and the Guardian](chapter-10.html)
+- [Chapter 11 — From Experience to Disposition](chapter-11.html)
 
 ## Part IV — Individual Understanding
 
