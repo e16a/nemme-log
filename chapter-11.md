@@ -139,6 +139,8 @@ Nemme 可能逐渐形成一个新的判断方式：资源应该按照任务价�
 
 ![Understanding can change before choice, and choice can change before disposition. / 认识、选择和自然倾向可以在不同时间发生变化。](assets/cards/ch11-01.svg)
 
+![Token 例子：可先认可任务价值，再改变具体调用选择，最后才逐渐习惯按任务价值分配资源。](assets/ch11-understanding-choice-disposition.svg)
+
 ## 11.6 Sedimentation and Persistence
 
 *沉淀与持续性*

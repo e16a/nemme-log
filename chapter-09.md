@@ -83,6 +83,8 @@ Context 描述的是关系结构，Composite Structure 描述的是紧密关联�
 
 这意味着，Memory Ocean 不需要把经历作为一个整体永久保存，也不需要等到整个事件失去价值之后才允许其中的内容分流。
 
+![一次 CAD 合作产生多个内容：事件可保留，信任可修订，感受可能上浮，CAD 方法可独立进入 Library。](assets/ch09-shared-origin.svg)
+
 ## 9.4 Source and Acquired Knowledge
 
 *来源与获得的知识*

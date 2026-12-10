@@ -250,6 +250,8 @@ Recall 可以抵消损耗，也可以进一步增加质量。如果一个节点�
 
 这体现了节点与关联各自独立的命运。
 
+![同一项目中，Ava 与 SOUL 的联结变弱，Ava 与项目的历史关联仍在，而项目与方法的关联获得强化。](assets/ch08-independent-links.svg)
+
 ## 8.7 Separation and Re-establishment
 
 *关联的脱离与重新建立*
