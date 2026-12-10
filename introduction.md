@@ -91,3 +91,7 @@ Together, these concepts establish the starting point for examining a central qu
 ## Part V — Research and Engineering Boundaries
 
 *理论边界与未来工程研究*
+
+## Standalone Essays
+
+- [Feeling Strange](feeling-strange.html)
