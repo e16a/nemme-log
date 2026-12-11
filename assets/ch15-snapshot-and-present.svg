@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="432" viewBox="0 0 760 432" role="img" aria-labelledby="title desc">
+<title id="title">恢复的是内部状态，不是当时的世界</title><desc id="desc">一年前的内部状态与今天的环境在恢复时相遇。恢复后的 Nemme 从这两个条件出发继续认识现在，而不是重走原来的路线。</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto-start-reverse"><path d="M1 1L6 4L1 7" fill="none" stroke="#CB9E6C" stroke-width="1.25"/></marker></defs>
+<rect x="6" y="6" width="748" height="420" rx="26" fill="#241E18" stroke="#695442"/>
+<g font-family="Microsoft YaHei, Noto Sans SC, PingFang SC, sans-serif">
+<text x="40" y="55" font-size="27" font-weight="600" fill="#F0DFCA">恢复的是内部状态，不是当时的世界</text>
+<rect x="40" y="91" width="318" height="99" rx="15" fill="#30261E" stroke="#79604A"/>
+<rect x="402" y="91" width="318" height="99" rx="15" fill="#30261E" stroke="#79604A"/>
+<g fill="#E5BE8F" font-size="23"><text x="62" y="129">一年前 · 内部快照</text><text x="424" y="129">今天 · 外部环境</text></g>
+<g fill="#D5C5B1" font-size="18"><text x="62" y="161">当时的记忆结构与认识</text><text x="424" y="161">系统、文件与项目继续变化</text></g>
+<g stroke="#CB9E6C" stroke-width="2" fill="none" marker-end="url(#arrow)"><path d="M199 191V214Q199 226 211 226H282V252"/><path d="M561 191V214Q561 226 549 226H478V252"/><path d="M380 334V365"/></g>
+<rect x="142" y="254" width="476" height="79" rx="17" fill="#382B21" stroke="#AB8058"/>
+<text x="380" y="286" text-anchor="middle" fill="#F0DFCA" font-size="22">恢复后的 Nemme</text>
+<text x="380" y="312" text-anchor="middle" fill="#D5C5B1" font-size="18">拿着过去的认识，遇到变化了的现实</text>
+<text x="380" y="395" text-anchor="middle" fill="#E5BE8F" font-size="21">重新认识现在，继续形成新的经历</text></g></svg>

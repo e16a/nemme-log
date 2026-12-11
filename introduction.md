@@ -89,6 +89,9 @@ Together, these concepts establish the starting point for examining a central qu
 
 *个体认识与记忆运作*
 
+- [Chapter 14 — Information and Representation](chapter-14.html)
+- [Chapter 15 — Situated Knowledge](chapter-15.html)
+
 ## Part V — Research and Engineering Boundaries
 
 *理论边界与未来工程研究*
