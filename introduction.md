@@ -84,11 +84,13 @@ Together, these concepts establish the starting point for examining a central qu
 
 - [Chapter 10 — Birth, Capability and the Guardian](chapter-10.html)
 - [Chapter 11 — From Experience to Disposition](chapter-11.html)
+- [Chapter 12 — Agency and Symbiotic Co-existence](chapter-12.html)
 
 ## Part IV — Individual Understanding
 
 *个体认识与记忆运作*
 
+- [Chapter 13 — Digital Situatedness](chapter-13.html)
 - [Chapter 14 — Information and Representation](chapter-14.html)
 - [Chapter 15 — Situated Knowledge](chapter-15.html)
 

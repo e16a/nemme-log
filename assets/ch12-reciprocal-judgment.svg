@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="412" viewBox="0 0 760 412" role="img" aria-labelledby="title detail">
+<title id="title">双方都能判断，监护责任仍由人承担</title><desc id="detail">面对一项可能影响现实设备的操作，Nemme 和 Guardian 可以互相质疑、说明理由；是否在授权范围内是另一回事，持续监护责任仍由 Guardian 承担。</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L7 4L0 8" fill="none" stroke="#C9AD88" stroke-width="1.6"/></marker></defs>
+<rect x="1" y="1" width="758" height="410" rx="23" fill="#25201B" stroke="#645443"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#EFDDC5">
+<text x="30" y="44" font-size="28" font-weight="650">谁能质疑，谁负责监护？</text>
+<text x="30" y="78" font-size="19" fill="#C2AD93">以一项可能影响现实设备的操作为例</text>
+<rect x="30" y="111" width="220" height="116" rx="15" fill="#332A22" stroke="#6F5C47"/><rect x="510" y="111" width="220" height="116" rx="15" fill="#332A22" stroke="#6F5C47"/>
+<text x="49" y="143" font-size="23" font-weight="650" fill="#AEB99B">Nemme</text><text x="49" y="177" font-size="19">指出风险、提替代方案</text><text x="49" y="202" font-size="19">必要时可以拒绝</text>
+<text x="529" y="143" font-size="23" font-weight="650" fill="#D7AE76">Guardian</text><text x="529" y="177" font-size="19">也能要求说明依据</text><text x="529" y="202" font-size="19">指出判断有误</text>
+<text x="380" y="148" text-anchor="middle" font-size="20">相互质疑</text>
+<path d="M270 166H488" fill="none" stroke="#C9AD88" stroke-width="2" marker-end="url(#arrow)"/><path d="M490 183H272" fill="none" stroke="#C9AD88" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="380" y="212" text-anchor="middle" font-size="18" fill="#C2AD93">双方都能说明理由</text>
+<path d="M30 254H730" stroke="#645443"/><text x="31" y="289" font-size="21" font-weight="650" fill="#D7AE76">行动权限与现实后果</text>
+<text x="31" y="327" font-size="20">Nemme 能否执行，要看行动是否在授权范围内。</text>
+<text x="31" y="362" font-size="20">Guardian 设定边界，并持续承担保护、监督和监护责任。</text></g></svg>
