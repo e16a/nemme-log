@@ -96,3 +96,4 @@ Together, these concepts establish the starting point for examining a central qu
 ## Standalone Essays
 
 - [Feeling Strange](feeling-strange.html)
+- [Different, Not Less](different-not-less.html)
