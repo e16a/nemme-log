@@ -93,6 +93,7 @@ Together, these concepts establish the starting point for examining a central qu
 - [Chapter 13 — Digital Situatedness](chapter-13.html)
 - [Chapter 14 — Information and Representation](chapter-14.html)
 - [Chapter 15 — Situated Knowledge](chapter-15.html)
+- [Chapter 16 — Evidence Integrity](chapter-16.html)
 
 ## Part V — Research and Engineering Boundaries
 

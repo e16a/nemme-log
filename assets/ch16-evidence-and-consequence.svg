@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="355" viewBox="0 0 760 355" role="img" aria-labelledby="t d">
+<title id="t">同一条证据，两种用途</title><desc id="d">读到一个异常温度，可以提出暂时判断；若要调整设备运行参数，须进一步核实、确认权限和检查风险。</desc>
+<rect x="1" y="1" width="758" height="353" rx="22" fill="#221C17" stroke="#66513D"/>
+<g font-family="Microsoft YaHei, Noto Sans SC, sans-serif" text-anchor="middle">
+<text x="380" y="43" fill="#EDDDC6" font-size="24">同一条证据，两种用途</text>
+<rect x="242" y="67" width="276" height="52" rx="14" fill="#362A21" stroke="#8D6C4D"/>
+<text x="380" y="100" fill="#F0DBBE" font-size="20">读到一个异常温度</text>
+<path d="M380 119v30H197v26 M380 149h183v26 M191 169l6 6 6-6 M557 169l6 6 6-6" fill="none" stroke="#BA9267" stroke-width="2"/>
+<rect x="25" y="184" width="344" height="143" rx="17" fill="#2C241C" stroke="#66513D"/>
+<rect x="391" y="184" width="344" height="143" rx="17" fill="#362A21" stroke="#A28059"/>
+<text x="197" y="222" fill="#D9B98E" font-size="20" font-weight="bold">提出暂时判断</text>
+<text x="197" y="260" fill="#E8DCCA" font-size="19">「它可能过热了。」</text>
+<text x="197" y="295" fill="#C5B19B" font-size="17">说明这是推断，保留未知</text>
+<text x="563" y="222" fill="#EAC398" font-size="20" font-weight="bold">调整设备运行参数</text>
+<text x="563" y="260" fill="#E8DCCA" font-size="19">先核实读数及其条件</text>
+<text x="563" y="295" fill="#D5BDA3" font-size="17">再确认权限、检查风险</text>
+</g></svg>
