@@ -1,9 +1,11 @@
 ---
 layout: default
-title: "Chapter 1 — Beyond Conversation Logs"
+title: "Part I · Chapter 1 — Beyond Conversation Logs"
 permalink: /chapter-01.html
 ---
-# Chapter 1 — Beyond Conversation Logs
+<span id="chapter-1--beyond-conversation-logs"></span>
+
+# Part I · Chapter 1 — Beyond Conversation Logs
 
 *超越聊天记录：记忆如何成为个体的一部分*
 

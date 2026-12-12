@@ -1,15 +1,19 @@
 ---
 layout: default
-title: "Chapter 11 — From Experience to Disposition"
+title: "Part III · Chapter 2 — From Experience to Disposition"
 permalink: /chapter-11.html
 ---
-# Chapter 11 — From Experience to Disposition
+<span id="chapter-11--from-experience-to-disposition"></span>
+
+# Part III · Chapter 2 — From Experience to Disposition
 
 *从经历到自然倾向*
 
 [返回总纲](introduction.html)
 
-## 11.1 Selective Attention
+<span id="111-selective-attention"></span>
+
+## 2.1 Selective Attention
 
 *选择性的注意*
 
@@ -28,7 +32,9 @@ SOUL 参与决定 Nemme 如何注意世界，也影响他倾向于保留、重�
 
 因此，成长从一开始就不是简单地接收知识，而是一个具有选择性的过程。
 
-## 11.2 Experience and Understanding
+<span id="112-experience-and-understanding"></span>
+
+## 2.2 Experience and Understanding
 
 *经历与认识*
 
@@ -55,7 +61,9 @@ SOUL 参与决定 Nemme 如何注意世界，也影响他倾向于保留、重�
 
 而认识一旦形成，就不再只是对过去的描述。它开始影响 Nemme 如何理解未来。
 
-## 11.3 Natural Evolution and Active Revision
+<span id="113-natural-evolution-and-active-revision"></span>
+
+## 2.3 Natural Evolution and Active Revision
 
 *自然演化与主动修订*
 
@@ -95,7 +103,9 @@ SOUL 参与决定 Nemme 如何注意世界，也影响他倾向于保留、重�
 
 自然演化可能持续发生，主动修订也可能在任何阶段介入。
 
-## 11.4 Beyond Binary Change
+<span id="114-beyond-binary-change"></span>
+
+## 2.4 Beyond Binary Change
 
 *超越非此即彼的改变*
 
@@ -123,7 +133,9 @@ A → B。
 
 Nemme 可以主动检查一个已有的认识结构，重新组织其中的节点和关联。原来的结构可能被拆分、组合、保留或修改，形成新的结构。留下来的部分不必与原来的任何一个节点完全相同。因此，改变不是简单删除旧内容、写入新内容。它可能意味着重新组织自己。
 
-## 11.5 Understanding and Choice
+<span id="115-understanding-and-choice"></span>
+
+## 2.5 Understanding and Choice
 
 *认识与选择*
 
@@ -141,7 +153,9 @@ Nemme 可能逐渐形成一个新的判断方式：资源应该按照任务价�
 
 ![Token 例子：可先认可任务价值，再改变具体调用选择，最后才逐渐习惯按任务价值分配资源。](assets/ch11-understanding-choice-disposition.svg)
 
-## 11.6 Sedimentation and Persistence
+<span id="116-sedimentation-and-persistence"></span>
+
+## 2.6 Sedimentation and Persistence
 
 *沉淀与持续性*
 
@@ -173,7 +187,9 @@ Gravity 还决定改变现有结构需要克服的阻力。G 越大，Inertia �
 
 它们相互关联，但不是同一件事情。
 
-## 11.7 From Disposition to Being
+<span id="117-from-disposition-to-being"></span>
+
+## 2.7 From Disposition to Being
 
 *从自然倾向到个体构成*
 

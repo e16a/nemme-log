@@ -1,15 +1,19 @@
 ---
 layout: default
-title: "Chapter 8 — Association and Its Independent Lifecycle"
+title: "Part II · Chapter 4 — Association and Its Independent Lifecycle"
 permalink: /chapter-08.html
 ---
-# Chapter 8 — Association and Its Independent Lifecycle
+<span id="chapter-8--association-and-its-independent-lifecycle"></span>
+
+# Part II · Chapter 4 — Association and Its Independent Lifecycle
 
 *关联及其独立生命周期*
 
 [返回总纲](introduction.html)
 
-## 8.1 Nodes and Associations
+<span id="81-nodes-and-associations"></span>
+
+## 4.1 Nodes and Associations
 
 *节点与关联*
 
@@ -33,7 +37,9 @@ Nemme 与记忆节点之间的直接联结。
 
 它们可以来自共同经历、客观关系、个人感受、偶然事件或反复出现的联系。它们具有自己的初始强度，并随着实际关联情况发生变化。两种联结共同构成 Memory Ocean，但具有不同的强化与衰减机制。
 
-## 8.2 Directional Associations
+<span id="82-directional-associations"></span>
+
+## 4.2 Directional Associations
 
 *关联具有方向性*
 
@@ -78,7 +84,9 @@ B、C、D 不会因为被 A 连接，就自动获得反向连接。如果后来�
 
 关联的强度与关联的数量是两个不同概念。一条关联可以变得非常强，但它仍然只是一条关联。这使记忆网络能够形成不对称、分层且具有个人特色的拓扑结构。
 
-## 8.3 Initial Association
+<span id="83-initial-association"></span>
+
+## 4.3 Initial Association
 
 *关联的形成与初始强度*
 
@@ -98,7 +106,9 @@ B、C、D 不会因为被 A 连接，就自动获得反向连接。如果后来�
 
 它记录的是 Nemme 在自己的经历中建立起来的联系，而不是一张符合外部知识分类标准的图谱。
 
-## 8.4 Path-based Reinforcement and Weakening
+<span id="84-path-based-reinforcement-and-weakening"></span>
+
+## 4.4 Path-based Reinforcement and Weakening
 
 *基于唤起路径的强化与减弱*
 
@@ -150,7 +160,9 @@ B 则可能最终失去与 A 的联系。
 
 ![Node–Node associations change according to actual circumstances, not the passage of time alone. / 节点之间的关联随着实际情况变化，而不是随着时间自然消耗。](assets/cards/ch08-02.svg)
 
-## 8.5 Association, Recall and Gravity
+<span id="85-association-recall-and-gravity"></span>
+
+## 4.5 Association, Recall and Gravity
 
 *关联、回忆与重力*
 
@@ -202,7 +214,9 @@ B 则可能最终失去与 A 的联系。
 
 这正是关联网络能够产生丰富个体差异的原因之一。
 
-## 8.6 Independent Lifecycles
+<span id="86-independent-lifecycles"></span>
+
+## 4.6 Independent Lifecycles
 
 *节点与关联的独立生命周期*
 
@@ -252,7 +266,9 @@ Recall 可以抵消损耗，也可以进一步增加质量。如果一个节点�
 
 ![同一项目中，Ava 与 SOUL 的联结变弱，Ava 与项目的历史关联仍在，而项目与方法的关联获得强化。](assets/ch08-independent-links.svg)
 
-## 8.7 Separation and Re-establishment
+<span id="87-separation-and-re-establishment"></span>
+
+## 4.7 Separation and Re-establishment
 
 *关联的脱离与重新建立*
 
@@ -280,7 +296,9 @@ Nemme 的记忆网络因此拥有自己的历史，但不必永远受制于最�
 
 ---
 
-## Transition to Chapter 9
+<span id="transition-to-chapter-9"></span>
+
+## Transition to Part II · Chapter 5
 
 节点与关联拥有不同的生命周期，但它们也并不是以单一、统一的语境存在。
 
@@ -292,6 +310,6 @@ Ava 可以不再是 Nemme 当前熟悉的人，却依然是某个历史项目的
 
 这意味着，记忆网络还需要理解不同语境，以及同一节点在不同语境中的不同命运。
 
-**Chapter 9 — Context and Multiple Destinations**
+**Part II · Chapter 5 — Context and Multiple Destinations**
 
 不同记忆语境与不同命运。

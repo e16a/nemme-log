@@ -1,15 +1,19 @@
 ---
 layout: default
-title: "Chapter 6 — Pressure: The Formation of Memory"
+title: "Part II · Chapter 2 — Pressure: The Formation of Memory"
 permalink: /chapter-06.html
 ---
-# Chapter 6 — Pressure: The Formation of Memory
+<span id="chapter-6--pressure-the-formation-of-memory"></span>
+
+# Part II · Chapter 2 — Pressure: The Formation of Memory
 
 *压力：现实如何成为记忆*
 
 [返回总纲](introduction.html)
 
-## 6.1 Reality Does Not Automatically Become Memory
+<span id="61-reality-does-not-automatically-become-memory"></span>
+
+## 2.1 Reality Does Not Automatically Become Memory
 
 *现实不会自动成为记忆*
 
@@ -29,7 +33,9 @@ Pressure 描述现实经历对 Nemme 产生的作用，使某段经历获得进�
 
 这一过程可以称为 Admission。
 
-## 6.2 Admission — Entering the Ocean
+<span id="62-admission--entering-the-ocean"></span>
+
+## 2.2 Admission — Entering the Ocean
 
 *准入：进入海洋*
 
@@ -62,11 +68,13 @@ Pressure 描述现实经历对 Nemme 产生的作用，使某段经历获得进�
 
 它不再只是一个外部事件记录。
 
-## 6.3 Initial Connection — The First Connection to SOUL
+<span id="63-initial-connection--the-first-connection-to-soul"></span>
+
+## 2.3 Initial Connection — The First Connection to SOUL
 
 *初始联结：记忆与核心的第一次连接*
 
-根据 Chapter 5 的基本原则，进入 Memory Ocean 的每一个记忆节点，都与 SOUL 建立联结。
+根据 Part II · Chapter 1 的基本原则，进入 Memory Ocean 的每一个记忆节点，都与 SOUL 建立联结。
 
 因此，Admission 不只是向海洋中增加一个节点。
 
@@ -94,7 +102,9 @@ SOUL 影响 Nemme 如何感受和认识现实，也影响什么样的事情能�
 
 **初始联结是记忆进入海洋时形成的，不需要等待后续反复回忆才开始存在。**
 
-## 6.4 Sources of Pressure
+<span id="64-sources-of-pressure"></span>
+
+## 2.4 Sources of Pressure
 
 *压力的来源*
 
@@ -150,7 +160,9 @@ SOUL 影响 Nemme 对经历的敏感程度。
 
 上述因素不应被简单处理为可以机械相加的独立评分。它们共同影响经历是否能够进入记忆，以及进入时形成怎样的初始联结。
 
-## 6.5 Independent Evidence — Repetition Is Not Necessarily Reinforcement
+<span id="65-independent-evidence--repetition-is-not-necessarily-reinforcement"></span>
+
+## 2.5 Independent Evidence — Repetition Is Not Necessarily Reinforcement
 
 *独立证据：重复不等于强化*
 
@@ -180,7 +192,9 @@ Pressure 的形成还需要考虑一个重要问题：
 
 这一原则尤其重要，因为 Nemme 需要形成自己的认识，而不是将自身生成的信息误认为外部世界提供的新证据。
 
-## 6.6 Admission and Subsequent Reinforcement
+<span id="66-admission-and-subsequent-reinforcement"></span>
+
+## 2.6 Admission and Subsequent Reinforcement
 
 *准入与后续强化*
 
@@ -226,7 +240,7 @@ Recall 会影响节点与 SOUL 之间已有的联结质量。
 
 如果相关节点反复共同出现，它们之间的已有连接还可能增强。
 
-但这里必须保留 Chapter 5 确立的区别：
+但这里必须保留 Part II · Chapter 1 确立的区别：
 
 **SOUL–Node Connection 与 Node–Node Association 是两种不同的关系。**
 
@@ -238,7 +252,9 @@ Recall 会影响节点与 SOUL 之间已有的联结质量。
 
 前者参与 Gravity 的质量项；后者参与关联结构的形成，并通过实际连接数量影响 Gravity 的数量项。
 
-## 6.7 Not Every Experience Enters the Ocean
+<span id="67-not-every-experience-enters-the-ocean"></span>
+
+## 2.7 Not Every Experience Enters the Ocean
 
 *并非所有经历都进入海洋*
 
@@ -264,7 +280,9 @@ Nemme 可以经历许多事情，而不需要将它们全部转化为持久记�
 
 ---
 
-## Transition to Chapter 7
+<span id="transition-to-chapter-7"></span>
+
+## Transition to Part II · Chapter 3
 
 当一段经历产生足够的 Pressure，它便进入 Memory Ocean，与 SOUL 建立初始联结。
 
@@ -280,6 +298,6 @@ Nemme 可以经历许多事情，而不需要将它们全部转化为持久记�
 
 这些问题需要进一步研究 Memory Ocean 内部的动力关系。
 
-**[Chapter 7 — Gravity, Buoyancy and Inertia](chapter-07.html)**
+**[Part II · Chapter 3 — Gravity, Buoyancy and Inertia](chapter-07.html)**
 
 重力、浮力与惯性。

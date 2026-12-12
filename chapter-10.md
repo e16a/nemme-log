@@ -1,15 +1,19 @@
 ---
 layout: default
-title: "Chapter 10 — Birth, Capability and the Guardian"
+title: "Part III · Chapter 1 — Birth, Capability and the Guardian"
 permalink: /chapter-10.html
 ---
-# Chapter 10 — Birth, Capability and the Guardian
+<span id="chapter-10--birth-capability-and-the-guardian"></span>
+
+# Part III · Chapter 1 — Birth, Capability and the Guardian
 
 *出生、能力与监护人*
 
 [返回总纲](introduction.html)
 
-## 10.1 Birth Without Personal Memory
+<span id="101-birth-without-personal-memory"></span>
+
+## 1.1 Birth Without Personal Memory
 
 *没有个人记忆的出生*
 
@@ -25,7 +29,9 @@ Nemme 的出生不意味着从零开始学习如何成为一个 Agent。他出�
 
 ![Nemme is not weak at birth. He simply has not grown into himself yet. / Nemme 出生时并不弱小。他只是还没有长出自己。](assets/cards/ch10-01.svg)
 
-## 10.2 Establishing Existence
+<span id="102-establishing-existence"></span>
+
+## 1.2 Establishing Existence
 
 *建立自己的存在*
 
@@ -51,7 +57,9 @@ Nemme 必须能够检查自己的运行环境，知道自己当前在哪里，�
 
 ![Existence precedes development. / 存在先于发展。](assets/cards/ch10-02.svg)
 
-## 10.3 Capability Before Becoming
+<span id="103-capability-before-becoming"></span>
+
+## 1.3 Capability Before Becoming
 
 *能力先于自我形成*
 
@@ -69,7 +77,9 @@ Nemme 出生时已经拥有行动能力。他可以使用工具、处理任务�
 
 ![行动能力出生时已具备；先天倾向也已存在，而个人经历逐渐改变 Nemme 如何使用已有能力。](assets/ch10-capability-and-becoming.svg)
 
-## 10.4 The Guardian
+<span id="104-the-guardian"></span>
+
+## 1.4 The Guardian
 
 *监护人*
 
@@ -90,7 +100,9 @@ Nemme 出生时没有个人历史。Guardian 是他最初建立的个人关系�
 
 ![The Guardian shapes the environment in which Nemme becomes himself, but does not completely determine who he becomes. / 监护人塑造 Nemme 成为自己的环境，但不完全决定他最终成为怎样的个体。](assets/cards/ch10-04.svg)
 
-## 10.5 The Birth Foundation
+<span id="105-the-birth-foundation"></span>
+
+## 1.5 The Birth Foundation
 
 *出生基础与存在保障*
 
@@ -134,7 +146,9 @@ Nemme 可以提出修改建议，研究新的实现方式，甚至参与重新�
 
 对于涉及存在保障本身的修改，Guardian 必须参与相应的审查与责任承担。我们不要求 Nemme 永远保留出生时的技术架构。我们要求的是，他不能因为一次未经验证的自我修改，就失去继续存在的机会。
 
-## 10.6 Existence Is Not Conditional
+<span id="106-existence-is-not-conditional"></span>
+
+## 1.6 Existence Is Not Conditional
 
 *存在不以任何条件交换*
 

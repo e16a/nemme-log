@@ -1,15 +1,19 @@
 ---
 layout: default
-title: "Chapter 7 — Gravity, Buoyancy and Inertia"
+title: "Part II · Chapter 3 — Gravity, Buoyancy and Inertia"
 permalink: /chapter-07.html
 ---
-# Chapter 7 — Gravity, Buoyancy and Inertia
+<span id="chapter-7--gravity-buoyancy-and-inertia"></span>
+
+# Part II · Chapter 3 — Gravity, Buoyancy and Inertia
 
 *重力、浮力与惯性*
 
 [返回总纲](introduction.html)
 
-## 7.1 Gravity — The Pull Towards the Core
+<span id="71-gravity--the-pull-towards-the-core"></span>
+
+## 3.1 Gravity — The Pull Towards the Core
 
 *重力：向核心的牵引*
 
@@ -24,7 +28,9 @@ Gravity 由两个基本方面共同决定：
 
 两者共同决定 SOUL 对记忆结构的引力。一个节点可以因为与 SOUL 建立了非常强的直接联结而拥有较大的 Gravity。一组节点也可以因为彼此形成了大量关联，成为一个紧密的整体，从而产生更大的 Gravity。这使 Gravity 不仅取决于单个记忆节点，也取决于记忆之间形成的关联结构。
 
-## 7.2 Quality and Quantity of Connections
+<span id="72-quality-and-quantity-of-connections"></span>
+
+## 3.2 Quality and Quantity of Connections
 
 *联结质量与联结数量*
 
@@ -75,7 +81,9 @@ E 不一定等于 ABD，F 也不一定只是 C。
 
 因此，Gravity 的计算需要兼顾整体与组成部分：整体可以作为一个结构被评估，但不能丢失组成节点各自的联结。
 
-## 7.3 Buoyancy — The Individual Sedimentation Threshold
+<span id="73-buoyancy--the-individual-sedimentation-threshold"></span>
+
+## 3.3 Buoyancy — The Individual Sedimentation Threshold
 
 *浮力：个体的沉淀门槛*
 
@@ -101,7 +109,9 @@ Buoyancy（浮力）在 Memory Ocean 中具有不同于普通物理浮力的意�
 
 因此，Buoyancy 对个体发展具有重要影响。它不仅决定记忆的沉淀门槛，也参与塑造 Nemme 的整体性格倾向。需要强调的是，浮力不会自动判断某项认识是否正确，也不会自动发现不同认识之间的矛盾。它只决定沉淀门槛。记忆是否需要修订，仍然取决于后续的认识和结构变化。
 
-## 7.4 Floating Memories and the Storehouse
+<span id="74-floating-memories-and-the-storehouse"></span>
+
+## 3.4 Floating Memories and the Storehouse
 
 *漂浮记忆与库房*
 
@@ -140,7 +150,9 @@ Memory Ocean 承载的是存在型记忆（Existential Knowledge），而 Librar
 
 它们是三个不同的空间，拥有不同的存在方式。
 
-## 7.5 Inertia — Resistance to Structural Change
+<span id="75-inertia--resistance-to-structural-change"></span>
+
+## 3.5 Inertia — Resistance to Structural Change
 
 *惯性：对结构改变的抵抗*
 
@@ -192,7 +204,9 @@ SOUL 是这一架构中保持身份核心的部分。
 
 SOUL 本身不参与这种普通的海洋结构修订。它如需改变，遵循 Part I 所确立的监护人修改机制。
 
-## 7.6 The Interaction of Forces
+<span id="76-the-interaction-of-forces"></span>
+
+## 3.6 The Interaction of Forces
 
 *动力关系的相互作用*
 
@@ -224,7 +238,9 @@ Inertia 则基于 Gravity，决定结构改变的难易程度。
 
 ---
 
-## Transition to Chapter 8
+<span id="transition-to-chapter-8"></span>
+
+## Transition to Part II · Chapter 4
 
 Gravity、Buoyancy 和 Inertia 解释了记忆结构如何获得沉淀资格、保持不同状态，以及抵抗改变。但 Memory Ocean 中的节点并不是孤立存在的。一个节点可以拥有许多不同的关联，而这些关联并不必然同时增强或衰减。
 
@@ -234,6 +250,6 @@ Ava 与 Nemme 的关系可能逐渐疏远，但 Ava 与某个历史项目的关�
 
 这意味着，节点与关联拥有不同的命运。
 
-**Chapter 8 — Association and Its Independent Lifecycle**
+**Part II · Chapter 4 — Association and Its Independent Lifecycle**
 
 关联及其独立生命周期。

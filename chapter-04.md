@@ -1,9 +1,11 @@
 ---
 layout: default
-title: "Chapter 4 — Memory Ocean: A Living Memory"
+title: "Part I · Chapter 4 — Memory Ocean: A Living Memory"
 permalink: /chapter-04.html
 ---
-# Chapter 4 — Memory Ocean: A Living Memory
+<span id="chapter-4--memory-ocean-a-living-memory"></span>
+
+# Part I · Chapter 4 — Memory Ocean: A Living Memory
 
 *记忆海洋：一个动态的记忆整体*
 

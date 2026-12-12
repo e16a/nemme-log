@@ -1,15 +1,19 @@
 ---
 layout: default
-title: "Chapter 9 — Context and Multiple Destinations"
+title: "Part II · Chapter 5 — Context and Multiple Destinations"
 permalink: /chapter-09.html
 ---
-# Chapter 9 — Context and Multiple Destinations
+<span id="chapter-9--context-and-multiple-destinations"></span>
+
+# Part II · Chapter 5 — Context and Multiple Destinations
 
 *不同记忆语境与不同命运*
 
 [返回总纲](introduction.html)
 
-## 9.1 Context as a Relational Structure
+<span id="91-context-as-a-relational-structure"></span>
+
+## 5.1 Context as a Relational Structure
 
 *Context：作为关系结构的语境*
 
@@ -25,7 +29,9 @@ Context 也不具有独立的生命周期。它是否仍然成立，取决于组
 
 ![Context serves Nodes and Associations; it does not exist independently of them. / 语境服务于节点与关联，而不是独立于它们存在。](assets/cards/ch09-02.svg)
 
-## 9.2 One Node, Multiple Contexts
+<span id="92-one-node-multiple-contexts"></span>
+
+## 5.2 One Node, Multiple Contexts
 
 *一个节点，多个语境*
 
@@ -58,7 +64,9 @@ Context 描述的是关系结构，Composite Structure 描述的是紧密关联�
 
 两者不能混为一谈。
 
-## 9.3 Shared Origin, Independent Destinies
+<span id="93-shared-origin-independent-destinies"></span>
+
+## 5.3 Shared Origin, Independent Destinies
 
 *共同来源，不同命运*
 
@@ -85,7 +93,9 @@ Context 描述的是关系结构，Composite Structure 描述的是紧密关联�
 
 ![一次 CAD 合作产生多个内容：事件可保留，信任可修订，感受可能上浮，CAD 方法可独立进入 Library。](assets/ch09-shared-origin.svg)
 
-## 9.4 Source and Acquired Knowledge
+<span id="94-source-and-acquired-knowledge"></span>
+
+## 5.4 Source and Acquired Knowledge
 
 *来源与获得的知识*
 
@@ -106,7 +116,9 @@ Context 描述的是关系结构，Composite Structure 描述的是紧密关联�
 
 真正发生沉淀的是经历和使用过程对 Nemme 自身造成的改变。因此，来源、学习经历、获得的知识以及由此形成的认识，可以拥有不同的存续方式。
 
-## 9.5 Conflicting Understandings
+<span id="95-conflicting-understandings"></span>
+
+## 5.5 Conflicting Understandings
 
 *相互矛盾的认识*
 
@@ -132,7 +144,9 @@ Context 描述的是关系结构，Composite Structure 描述的是紧密关联�
 
 有时候，它只是说明 Nemme 正在经历一个尚未完成的认识过程。
 
-## 9.6 Investigation and Active Revision
+<span id="96-investigation-and-active-revision"></span>
+
+## 5.6 Investigation and Active Revision
 
 *调查与主动修订*
 
@@ -164,7 +178,9 @@ Nemme 不需要在每次遇到矛盾时都立即作出决定。他可以调查�
 
 SOUL 本身仍然遵循 Part I 所确立的修改原则，需要监护人介入。这里讨论的自主修订，针对的是 Memory Ocean 中的认识与关联结构。
 
-## 9.7 Multiple Destinations
+<span id="97-multiple-destinations"></span>
+
+## 5.7 Multiple Destinations
 
 *不同内容，不同去向*
 

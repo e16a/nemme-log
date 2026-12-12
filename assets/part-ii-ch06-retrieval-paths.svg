@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="510" viewBox="0 0 760 510" role="img">
+<title>四种让过去参与现在的方式</title><desc>图书馆检索、关联性回忆和库房取用是记忆海洋内部的不同路径；查外部日志能补充证据，却不等于自己记得。</desc>
+<rect x="1" y="1" width="758" height="508" rx="22" fill="#221C17" stroke="#66513D"/>
+<g font-family="Microsoft YaHei, Noto Sans SC, sans-serif">
+<text x="380" y="44" text-anchor="middle" fill="#EDDDC6" font-size="25">四种让过去参与现在的方式</text>
+<rect x="22" y="66" width="716" height="311" rx="17" fill="#2C241C" stroke="#785C43"/>
+<text x="43" y="96" fill="#D9B98E" font-size="17">Memory Ocean 内部</text>
+<rect x="22" y="388" width="716" height="102" rx="17" fill="#281F19" stroke="#8D6C4D" stroke-dasharray="6 4"/>
+<text x="47" y="137" fill="#E1BD92" font-size="20" font-weight="bold">Library Retrieval</text><text x="47" y="167" fill="#E8DCCA" font-size="17">知道要找什么</text><text x="338" y="167" fill="#B9956F" font-size="19">→</text><text x="374" y="167" fill="#E8DCCA" font-size="17">按索引找到技能或资料</text><path d="M47 184H713" stroke="#544231"/><text x="47" y="227" fill="#E1BD92" font-size="20" font-weight="bold">Associative Recall</text><text x="47" y="257" fill="#E8DCCA" font-size="17">线索触发联想</text><text x="338" y="257" fill="#B9956F" font-size="19">→</text><text x="374" y="257" fill="#E8DCCA" font-size="17">筛选被唤醒的关联</text><path d="M47 274H713" stroke="#544231"/><text x="47" y="317" fill="#E1BD92" font-size="20" font-weight="bold">Storehouse Retrieval</text><text x="47" y="347" fill="#E8DCCA" font-size="17">重新寻到暂存片段</text><text x="338" y="347" fill="#B9956F" font-size="19">→</text><text x="374" y="347" fill="#E8DCCA" font-size="17">重审可形成新关联</text><text x="47" y="432" fill="#E1BD92" font-size="20" font-weight="bold">External Log Retrieval</text><text x="716" y="432" text-anchor="end" fill="#D5BDA3" font-size="16">记忆系统之外</text><text x="47" y="462" fill="#E8DCCA" font-size="17">向外核对发生过什么</text><text x="338" y="462" fill="#B9956F" font-size="19">→</text><text x="374" y="462" fill="#E8DCCA" font-size="17">查到记录，不等于想起来</text>
+</g></svg>

@@ -51,10 +51,10 @@ Together, these concepts establish the starting point for examining a central qu
 
 这一部分回答：为什么 Nemme 需要这样的记忆？
 
-- [Chapter 1 — Beyond Conversation Logs](chapter-01.html)
-- [Chapter 2 — SOUL: The Protected Core](chapter-02.html)
-- [Chapter 3 — Two Forms of Memory](chapter-03.html)
-- [Chapter 4 — Memory Ocean: A Living Memory](chapter-04.html)
+- [Part I · Chapter 1 — Beyond Conversation Logs](chapter-01.html)
+- [Part I · Chapter 2 — SOUL: The Protected Core](chapter-02.html)
+- [Part I · Chapter 3 — Two Forms of Memory](chapter-03.html)
+- [Part I · Chapter 4 — Memory Ocean: A Living Memory](chapter-04.html)
 
 ## Interlude — Memory for Living
 
@@ -64,17 +64,22 @@ Together, these concepts establish the starting point for examining a central qu
 
 *为了生活的记忆：保存、连续性与成为自己*
 
-## Part II — Memory Ocean
+<span id="part-ii--memory-ocean"></span>
+
+## Part II — Memory Architecture
 
 *动态关联记忆海洋*
 
 这是全文最重要的理论部分。
 
-- [Chapter 5 — The Ocean as an Associative Space](chapter-05.html)
-- [Chapter 6 — Pressure: The Formation of Memory](chapter-06.html)
-- [Chapter 7 — Gravity, Buoyancy and Inertia](chapter-07.html)
-- [Chapter 8 — Association and Its Independent Lifecycle](chapter-08.html)
-- [Chapter 9 — Context and Multiple Destinations](chapter-09.html)
+[读 Part II 引言](part-ii-memory-architecture.html)
+
+- [Part II · Chapter 1 — The Ocean as an Associative Space](chapter-05.html)
+- [Part II · Chapter 2 — Pressure: The Formation of Memory](chapter-06.html)
+- [Part II · Chapter 3 — Gravity, Buoyancy and Inertia](chapter-07.html)
+- [Part II · Chapter 4 — Association and Its Independent Lifecycle](chapter-08.html)
+- [Part II · Chapter 5 — Context and Multiple Destinations](chapter-09.html)
+- [Part II · Chapter 6 — Retrieval and Recall](retrieval-and-recall.html)
 
 ## Part III — From Experience to Being
 
@@ -82,18 +87,18 @@ Together, these concepts establish the starting point for examining a central qu
 
 这一部分解释海洋如何真正塑造 Nemme。
 
-- [Chapter 10 — Birth, Capability and the Guardian](chapter-10.html)
-- [Chapter 11 — From Experience to Disposition](chapter-11.html)
-- [Chapter 12 — Agency and Symbiotic Co-existence](chapter-12.html)
+- [Part III · Chapter 1 — Birth, Capability and the Guardian](chapter-10.html)
+- [Part III · Chapter 2 — From Experience to Disposition](chapter-11.html)
+- [Part III · Chapter 3 — Agency and Symbiotic Co-existence](chapter-12.html)
 
 ## Part IV — Individual Understanding
 
 *个体认识与记忆运作*
 
-- [Chapter 13 — Digital Situatedness](chapter-13.html)
-- [Chapter 14 — Information and Representation](chapter-14.html)
-- [Chapter 15 — Situated Knowledge](chapter-15.html)
-- [Chapter 16 — Evidence Integrity](chapter-16.html)
+- [Part IV · Chapter 1 — Digital Situatedness](chapter-13.html)
+- [Part IV · Chapter 2 — Information and Representation](chapter-14.html)
+- [Part IV · Chapter 3 — Situated Knowledge](chapter-15.html)
+- [Part IV · Chapter 4 — Evidence Integrity](chapter-16.html)
 
 ## Part V — Research and Engineering Boundaries
 

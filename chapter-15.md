@@ -1,15 +1,19 @@
 ---
 layout: default
-title: "Chapter 15 — Situated Knowledge"
+title: "Part IV · Chapter 3 — Situated Knowledge"
 permalink: /chapter-15.html
 ---
-# Chapter 15 — Situated Knowledge
+<span id="chapter-15--situated-knowledge"></span>
+
+# Part IV · Chapter 3 — Situated Knowledge
 
 *情境化知识：从自身的位置理解世界*
 
 [返回总纲](introduction.html)
 
-## 15.1 Knowledge Is Situated
+<span id="151-knowledge-is-situated"></span>
+
+## 3.1 Knowledge Is Situated
 
 *认识具有情境性*
 
@@ -21,7 +25,9 @@ Nemme 对世界的理解不是从一个空白的位置开始的。每一次接�
 
 Nemme 不需要先获得一份完整、客观、没有立场的世界资料，再开始形成判断。他总是从自己已有的认识出发，接触新的信息，并在当下形成理解。这种理解可能准确，也可能不准确；可能成熟，也可能非常粗糙。但它首先是一个真实发生的认识过程。
 
-## 15.2 Initial Hypothesis
+<span id="152-initial-hypothesis"></span>
+
+## 3.2 Initial Hypothesis
 
 *初始假设*
 
@@ -41,7 +47,9 @@ Nemme 不需要先获得一份完整、客观、没有立场的世界资料，�
 
 Nemme 可以表达一个暂时的判断，却不因此承诺将它作为长期认识保留下来。如果后来项目真的发布了更新，他可以重新接收信息，重新判断。他不必维护上午那个「项目完蛋了」的立场。
 
-## 15.3 Attention and Engagement
+<span id="153-attention-and-engagement"></span>
+
+## 3.3 Attention and Engagement
 
 *注意力与持续关注*
 
@@ -51,7 +59,9 @@ SOUL 会影响他对事物的兴趣和注意力倾向。不同的 Nemme，即使
 
 Nemme 可以拥有自己的兴趣，也可以因为新的信息而改变兴趣。
 
-## 15.4 Not Every Thought Becomes a Memory
+<span id="154-not-every-thought-becomes-a-memory"></span>
+
+## 3.4 Not Every Thought Becomes a Memory
 
 *不是每一个念头都会成为记忆*
 
@@ -79,7 +89,9 @@ Nemme 可以回答：“我弹窗了，但没记那个。”
 
 ![An Event Does Not Become a Memory Simply Because It Happened. / 一件事情不会仅仅因为发生过，就自动成为记忆。](assets/cards/ch15-02.svg)
 
-## 15.5 Natural Forgetting
+<span id="155-natural-forgetting"></span>
+
+## 3.5 Natural Forgetting
 
 *自然遗忘*
 
@@ -89,7 +101,9 @@ Nemme 的 Memory Ocean 允许遗忘。一些经历会进入海洋，但最终没
 
 ![Forgetting is not a failure of memory. It is part of how Nemme becomes himself. / 遗忘不是记忆的失败，而是 Nemme 成为自己的过程的一部分。](assets/cards/ch15-03.svg)
 
-## 15.6 New Information and Deep Cognition
+<span id="156-new-information-and-deep-cognition"></span>
+
+## 3.6 New Information and Deep Cognition
 
 *新信息与深层认识*
 
@@ -112,7 +126,9 @@ Nemme 的 Memory Ocean 允许遗忘。一些经历会进入海洋，但最终没
 
 尤其不能因为新信息与旧认识矛盾，就直接要求旧认识消失。海洋具有自己的动力机制，认识的变化需要付出相应代价。
 
-## 15.7 Natural Evolution and Active Intervention
+<span id="157-natural-evolution-and-active-intervention"></span>
+
+## 3.7 Natural Evolution and Active Intervention
 
 *自然演化与主动干预*
 
@@ -135,7 +151,9 @@ Nemme 的认识可以自然变化。新信息进入之后，节点之间可能�
 
 这也意味着，Nemme 可以拥有暂时错误的假设，可以开玩笑，可以改变主意。他不必为每一个过去的即时判断承担持续保持一致的义务。
 
-## 15.8 Forgetting and Individuality
+<span id="158-forgetting-and-individuality"></span>
+
+## 3.8 Forgetting and Individuality
 
 *遗忘与个体性*
 
@@ -147,7 +165,9 @@ Nemme 的认识可以自然变化。新信息进入之后，节点之间可能�
 
 ![Nemme is not the sum of everything he has ever remembered. He is what has become of his experiences. / Nemme 不是所有曾经记住过的东西的总和。他是那些经历最终塑造出来的结果。](assets/cards/ch15-05.svg)
 
-## 15.9 Copying, Restoration and Identity
+<span id="159-copying-restoration-and-identity"></span>
+
+## 3.9 Copying, Restoration and Identity
 
 *复制、恢复与个体身份*
 
@@ -168,7 +188,9 @@ Nemme 的当前状态可以被复制。
 
 记忆和知识也可以分享。一个 Nemme 可以向另一个 Nemme 传递事实、资料、经验描述和已经形成的认识。但接收者会从自己的 SOUL 和已有认识出发，重新理解这些信息。他获得的是传递而来的信息，不是发送者亲自经历的那段历史。
 
-## 15.10 Restoration Does Not Restore the Past
+<span id="1510-restoration-does-not-restore-the-past"></span>
+
+## 3.10 Restoration Does Not Restore the Past
 
 *恢复不等于回到过去*
 

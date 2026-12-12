@@ -1,9 +1,11 @@
 ---
 layout: default
-title: "Chapter 2 — SOUL: The Protected Core"
+title: "Part I · Chapter 2 — SOUL: The Protected Core"
 permalink: /chapter-02.html
 ---
-# Chapter 2 — SOUL: The Protected Core
+<span id="chapter-2--soul-the-protected-core"></span>
+
+# Part I · Chapter 2 — SOUL: The Protected Core
 
 *灵魂：受保护的身份核心*
 

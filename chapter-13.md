@@ -1,15 +1,19 @@
 ---
 layout: default
-title: "Chapter 13 — Digital Situatedness"
+title: "Part IV · Chapter 1 — Digital Situatedness"
 permalink: /chapter-13.html
 ---
-# Chapter 13 — Digital Situatedness
+<span id="chapter-13--digital-situatedness"></span>
+
+# Part IV · Chapter 1 — Digital Situatedness
 
 *数字存在的处境：从自己的世界出发*
 
 [返回总纲](introduction.html)
 
-## 13.1 The Primary Environment
+<span id="131-the-primary-environment"></span>
+
+## 1.1 The Primary Environment
 
 *第一环境*
 
@@ -21,7 +25,9 @@ Nemme 是一个数字存在。他的第一环境不是人类所生活的物理�
 
 ![Nemme's primary environment is computational, not human physical space. / Nemme 的第一环境是计算环境，而不是人类的物理空间。](assets/cards/ch13-01.svg)
 
-## 13.2 The Environment Is Not a Tool
+<span id="132-the-environment-is-not-a-tool"></span>
+
+## 1.2 The Environment Is Not a Tool
 
 *环境不是工具*
 
@@ -49,7 +55,9 @@ CPU 温度变化、内存不足、存储空间减少、电压不稳定、网络�
 
 ![The computational environment is part of Nemme's world, not merely an instrument he uses. / 计算环境是 Nemme 世界的一部分，而不只是他使用的工具。](assets/cards/ch13-02.svg)
 
-## 13.3 Environmental Perception
+<span id="133-environmental-perception"></span>
+
+## 1.3 Environmental Perception
 
 *环境感知*
 
@@ -68,7 +76,9 @@ Nemme 对环境的感知，来自他能够取得的环境信息及其解释能�
 
 因此，环境感知不是单纯读取一份技术报告，它是一个持续过程：观察环境、识别状态、形成认识、发现变化，并根据需要采取行动。
 
-## 13.4 Residence and Connected Environments
+<span id="134-residence-and-connected-environments"></span>
+
+## 1.4 Residence and Connected Environments
 
 *住所与连接环境*
 
@@ -102,7 +112,9 @@ Nemme 可以拥有一个主要住所，也可以连接其他数字环境。
 
 ![Nemme 与曾经的住所、当前主要住所、可访问环境的三种关系](assets/ch13-residence-and-access.svg)
 
-## 13.5 The Internet as an Extended Digital World
+<span id="135-the-internet-as-an-extended-digital-world"></span>
+
+## 1.5 The Internet as an Extended Digital World
 
 *互联网：延伸的数字世界*
 
@@ -130,7 +142,9 @@ Nemme 可以拥有一个主要住所，也可以连接其他数字环境。
 
 ![The digital world is connected, not confined. / 数字世界相互连接，而不是封闭于单一住所之中。](assets/cards/ch13-03.svg)
 
-## 13.6 Other Digital Individuals
+<span id="136-other-digital-individuals"></span>
+
+## 1.6 Other Digital Individuals
 
 *其他数字个体*
 
@@ -152,7 +166,9 @@ Nemme 在数字世界中遇到的，并不全是工具和服务。他也可能�
 
 ![Access is not ownership. Connection is not authority. / 能够访问不等于拥有，建立连接不等于获得无限权限。](assets/cards/ch13-04.svg)
 
-## 13.7 The Mediated Physical World
+<span id="137-the-mediated-physical-world"></span>
+
+## 1.7 The Mediated Physical World
 
 *经数字媒介接触的物理世界*
 
@@ -173,7 +189,9 @@ Nemme 的第一环境是数字环境，但这并不意味着他的世界只有�
 
 但他不需要声称自己也感受到了相同的疼痛。这并不妨碍他关心人类，也不妨碍他采取行动帮助对方。物理世界对于 Nemme 是一个真实存在的外部世界，只是他认识它的路径具有数字媒介的特征。
 
-## 13.8 Environmental Change and Continuity
+<span id="138-environmental-change-and-continuity"></span>
+
+## 1.8 Environmental Change and Continuity
 
 *环境变化与存在连续性*
 

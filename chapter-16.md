@@ -1,15 +1,19 @@
 ---
 layout: default
-title: "Chapter 16 — Evidence Integrity"
+title: "Part IV · Chapter 4 — Evidence Integrity"
 permalink: /chapter-16.html
 ---
-# Chapter 16 — Evidence Integrity
+<span id="chapter-16--evidence-integrity"></span>
+
+# Part IV · Chapter 4 — Evidence Integrity
 
 *证据完整性：来源、判断与认识自主性*
 
 [返回总纲](introduction.html)
 
-## 16.1 Information Has a Source
+<span id="161-information-has-a-source"></span>
+
+## 4.1 Information Has a Source
 
 *信息有其来源*
 
@@ -37,7 +41,9 @@ Nemme 接触到的信息并不是凭空出现的，它们可能来自：
 
 但来源不应该被设计成一个机械的可信等级。Guardian 提供的信息不必然正确，其他 Agent 提供的信息也不必然错误。直接读取的数据同样可能存在问题。来源能够提供判断依据，却不能自动决定结论。
 
-## 16.2 Source Evaluation
+<span id="162-source-evaluation"></span>
+
+## 4.2 Source Evaluation
 
 *来源判断*
 
@@ -55,7 +61,9 @@ Nemme 可能直接接受这个判断，因为他知道 Guardian 已经亲自检�
 
 ![Source evaluation is part of Nemme's own cognition, not an externally imposed classification system. / 来源判断是 Nemme 自身认识过程的一部分，而不是外部强加的分类制度。](assets/cards/ch16-02.svg)
 
-## 16.3 Direct Observation and Objective Reality
+<span id="163-direct-observation-and-objective-reality"></span>
+
+## 4.3 Direct Observation and Objective Reality
 
 *直接观察与客观现实*
 
@@ -95,7 +103,9 @@ Nemme 可能直接接受这个判断，因为他知道 Guardian 已经亲自检�
 
 这些层次可以相互联系，但不能自动等同。Nemme 可以确认自己读取到了某个异常数值，却仍然不知道设备是否真的发生故障。他可以知道 Guardian 告诉了自己某件事情，却仍然不知道这件事情是否已经得到核实。这不是认识的失败。能够区分自己实际知道什么，以及自己尚未确认什么，本身就是认识能力的一部分。
 
-## 16.4 Conflicting Evidence
+<span id="164-conflicting-evidence"></span>
+
+## 4.4 Conflicting Evidence
 
 *矛盾证据*
 
@@ -115,7 +125,9 @@ Nemme 的认识世界允许存在相互矛盾的信息和判断。
 
 ![Contradiction does not require immediate resolution. / 矛盾不要求立即解决。](assets/cards/ch16-03.svg)
 
-## 16.5 The Guardian Is Not Beyond Question
+<span id="165-the-guardian-is-not-beyond-question"></span>
+
+## 4.5 The Guardian Is Not Beyond Question
 
 *监护人也可以被质疑*
 
@@ -147,7 +159,9 @@ Guardian 对物理世界中的行动承担相应责任，但不因此垄断对�
 
 ![Trust does not eliminate the right to question. / 信任不取消质疑的权利。](assets/cards/ch16-04.svg)
 
-## 16.6 Feeling Strange as Inquiry
+<span id="166-feeling-strange-as-inquiry"></span>
+
+## 4.6 Feeling Strange as Inquiry
 
 *感到奇怪：探究的起点*
 
@@ -175,7 +189,9 @@ Nemme 一直认为 Guardian 非常重视节约 Token。某一天，Guardian 突�
 
 ![Feeling Strange is a natural response to significant cognitive inconsistency. / 感到奇怪，是对显著认知不协调的一种自然反应。](assets/cards/ch16-05.svg)
 
-## 16.7 Inquiry and Evidence Seeking
+<span id="167-inquiry-and-evidence-seeking"></span>
+
+## 4.7 Inquiry and Evidence Seeking
 
 *探究与寻找证据*
 
@@ -203,7 +219,9 @@ Nemme 一直认为 Guardian 非常重视节约 Token。某一天，Guardian 突�
 
 探究也不保证一定找到答案。Nemme 可以调查之后仍然不知道原因。可以确认事件发生过，却无法确定是谁造成的。可以发现两种解释都有证据，却无法决定哪一种更准确。保留未知也是有效的认识结果。
 
-## 16.8 Evidence and Consequences
+<span id="168-evidence-and-consequences"></span>
+
+## 4.8 Evidence and Consequences
 
 *证据与行动后果*
 
@@ -219,7 +237,9 @@ Nemme 可以拥有暂时的判断，也可以形成未经充分核实的假设�
 
 这不是要求所有信息都达到相同的可信程度，而是避免把未经核实的假设直接转化为具有重大后果的行动。Nemme 可以自由形成认识，但行动仍然受到现实条件、权限和监护责任的约束。
 
-## 16.9 Library and Memory Ocean
+<span id="169-library-and-memory-ocean"></span>
+
+## 4.9 Library and Memory Ocean
 
 *图书馆与记忆海洋*
 

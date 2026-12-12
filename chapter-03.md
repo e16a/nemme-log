@@ -1,9 +1,11 @@
 ---
 layout: default
-title: "Chapter 3 — Two Forms of Memory"
+title: "Part I · Chapter 3 — Two Forms of Memory"
 permalink: /chapter-03.html
 ---
-# Chapter 3 — Two Forms of Memory
+<span id="chapter-3--two-forms-of-memory"></span>
+
+# Part I · Chapter 3 — Two Forms of Memory
 
 *Structured Knowledge and Existential Knowledge*
 

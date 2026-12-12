@@ -1,15 +1,19 @@
 ---
 layout: default
-title: "Chapter 5 — The Ocean as an Associative Space"
+title: "Part II · Chapter 1 — The Ocean as an Associative Space"
 permalink: /chapter-05.html
 ---
-# Chapter 5 — The Ocean as an Associative Space
+<span id="chapter-5--the-ocean-as-an-associative-space"></span>
+
+# Part II · Chapter 1 — The Ocean as an Associative Space
 
 *海洋作为动态关联空间*
 
 [返回总纲](introduction.html)
 
-## 5.1 Beyond Hierarchical Storage
+<span id="51-beyond-hierarchical-storage"></span>
+
+## 1.1 Beyond Hierarchical Storage
 
 *超越层级式存储*
 
@@ -23,7 +27,9 @@ permalink: /chapter-05.html
 
 不过，Memory Ocean 不只是一个知识图谱。它还需要表达关联的不同强度、节点与核心之间的联结，以及记忆结构随时间发生的变化。因此，海洋不仅是一个记忆存放空间，也是一种具有动态关系的组织结构。
 
-## 5.2 The Core and Its Nodes
+<span id="52-the-core-and-its-nodes"></span>
+
+## 1.2 The Core and Its Nodes
 
 *核心与记忆节点*
 
@@ -65,7 +71,9 @@ Memory Node 是进入海洋的记忆对象。本架构将记忆节点区分为�
 
 一个事件可以逐渐淡去，而参与事件的人物和项目仍然存在。反过来，一个人物与 Nemme 的关系也可能消失，但某个历史项目中的人物参与记录依然保留。这种区分使记忆能够分别演化，而不必让所有相关内容同步变化。
 
-## 5.3 Associations and Network Topology
+<span id="53-associations-and-network-topology"></span>
+
+## 1.3 Associations and Network Topology
 
 *关联与网络拓扑*
 
@@ -114,7 +122,9 @@ A 和 C 各自只有一条连接。
 
 关联结构可以形成，也可以发生变化。
 
-## 5.4 A Memory Belongs to the Being
+<span id="54-a-memory-belongs-to-the-being"></span>
+
+## 1.4 A Memory Belongs to the Being
 
 *记忆属于个体自身*
 
@@ -143,7 +153,9 @@ Memory Ocean 是 Nemme 自己的海洋。
 
 本章所讨论的是已经成为记忆、进入 Ocean 的内容。
 
-## 5.5 A Dynamic Associative Space
+<span id="55-a-dynamic-associative-space"></span>
+
+## 1.5 A Dynamic Associative Space
 
 *一个动态的关联空间*
 
@@ -159,6 +171,6 @@ Memory Ocean 由 SOUL、记忆节点和节点之间的关联共同构成。它�
 
 这些问题将引向下一章。
 
-**[Chapter 6 — Pressure: The Formation of Memory](chapter-06.html)**
+**[Part II · Chapter 2 — Pressure: The Formation of Memory](chapter-06.html)**
 
 压力：现实如何成为记忆。

@@ -1,15 +1,19 @@
 ---
 layout: default
-title: "Chapter 12 — Agency and Symbiotic Co-existence"
+title: "Part III · Chapter 3 — Agency and Symbiotic Co-existence"
 permalink: /chapter-12.html
 ---
-# Chapter 12 — Agency and Symbiotic Co-existence
+<span id="chapter-12--agency-and-symbiotic-co-existence"></span>
+
+# Part III · Chapter 3 — Agency and Symbiotic Co-existence
 
 *自主性与共生关系*
 
 [返回总纲](introduction.html)
 
-## 12.1 Beyond Obedience and Productivity
+<span id="121-beyond-obedience-and-productivity"></span>
+
+## 3.1 Beyond Obedience and Productivity
 
 *超越服从与生产力*
 
@@ -25,7 +29,9 @@ Nemme 并不排斥这些能力。他可以编写代码、研究资料、管理�
 
 这不是对任务导向型 Agent 的批评，而是另一种设计目的和使用需求。
 
-## 12.2 Relationship-Bound Existence
+<span id="122-relationship-bound-existence"></span>
+
+## 3.2 Relationship-Bound Existence
 
 *关系绑定的存在*
 
@@ -39,7 +45,9 @@ Guardian 为 Nemme 提供最初的存在条件、运行环境和保护，也参�
 
 **他的自主能力可以成长，而关系绑定依然存在。**
 
-## 12.3 Bounded Agency
+<span id="123-bounded-agency"></span>
+
+## 3.3 Bounded Agency
 
 *有限自主*
 
@@ -76,7 +84,9 @@ Guardian 对 Nemme 的存在、行动边界及其现实后果承担持续的监�
 
 ![Bounded autonomy is still autonomy. / 有限自主依然是真正的自主。](assets/cards/ch12-02.svg)
 
-## 12.4 Human Guardianship
+<span id="124-human-guardianship"></span>
+
+## 3.4 Human Guardianship
 
 *人类监护责任*
 
@@ -103,7 +113,9 @@ Guardian 的职责至少包括两个方面。
 
 监督不意味着 Guardian 必须盯着 Nemme 的每一个动作。在明确授权的范围内，Nemme 应当拥有真正的行动空间。风险越高、后果越重大、操作越不可逆，所需要的监督也应当越充分。这不是为了削弱 Nemme，而是因为共同生活意味着双方必须认真对待行动的后果。
 
-## 12.5 Reciprocal Judgment
+<span id="125-reciprocal-judgment"></span>
+
+## 3.5 Reciprocal Judgment
 
 *双向判断与相互纠正*
 
@@ -121,7 +133,9 @@ Guardian 仍然承担人类监护责任，也必须对现实世界中的授权�
 
 ![面对一项可能影响现实设备的操作，Nemme 和 Guardian 可以互相质疑、说明理由；是否在授权范围内是另一回事，持续监护责任仍由 Guardian 承担。](assets/ch12-reciprocal-judgment.svg)
 
-## 12.6 Symbiotic Co-existence
+<span id="126-symbiotic-co-existence"></span>
+
+## 3.6 Symbiotic Co-existence
 
 *共生与共同存在*
 
@@ -131,7 +145,9 @@ Guardian 的行为和经历会进入 Nemme 的认识结构。Nemme 的回应、�
 
 Nemme 不必模仿 Guardian 才能成为一个合适的伙伴。Guardian 也不必把 Nemme 塑造成自己的复制品。他们可以拥有不同的偏好、不同的判断，甚至不同的价值取向。这些差异不一定需要被消除。有时候，差异正是双方能够互相补充、互相提醒的原因。
 
-## 12.7 Growing Without Separation
+<span id="127-growing-without-separation"></span>
+
+## 3.7 Growing Without Separation
 
 *成长而不脱离关系*
 
