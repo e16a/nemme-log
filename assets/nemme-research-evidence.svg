@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="336" viewBox="0 0 640 336" role="img" aria-labelledby="t d">
+<title id="t">三种互补的研究证据</title><desc id="d">三类观察回答不同问题：规模、时间与设计条件。它们不互相替代。</desc>
+<rect x="1" y="1" width="638" height="334" rx="22" fill="#211A14" stroke="#5B4532"/>
+<g font-family="Microsoft YaHei, Noto Sans SC, sans-serif">
+<text x="30" y="41" fill="#E9D1A8" font-size="24" font-weight="bold">三类观察，各自回答不同的问题</text>
+<rect x="30" y="67" width="580" height="72" rx="14" fill="#18130F"/><rect x="27" y="63" width="580" height="72" rx="14" fill="#30261C" stroke="#695239"/><text x="46" y="90" fill="#CAA671" font-family="Georgia, serif" font-size="20">01</text><text x="91" y="90" fill="#E9D1A8" font-weight="bold" font-size="21">大规模自然观察</text><text x="91" y="117" fill="#E1D2BF" font-size="19">看真实使用中反复出现的问题和非预期行为</text>
+<rect x="30" y="150" width="580" height="72" rx="14" fill="#18130F"/><rect x="27" y="146" width="580" height="72" rx="14" fill="#30261C" stroke="#695239"/><text x="46" y="173" fill="#CAA671" font-family="Georgia, serif" font-size="20">02</text><text x="91" y="173" fill="#E9D1A8" font-weight="bold" font-size="21">长期纵向观察</text><text x="91" y="200" fill="#E1D2BF" font-size="19">看同一个体跨版本、跨时间的变化与连续性</text>
+<rect x="30" y="233" width="580" height="72" rx="14" fill="#18130F"/><rect x="27" y="229" width="580" height="72" rx="14" fill="#30261C" stroke="#695239"/><text x="46" y="256" fill="#CAA671" font-family="Georgia, serif" font-size="20">03</text><text x="91" y="256" fill="#E9D1A8" font-weight="bold" font-size="21">设计导向观察</text><text x="91" y="283" fill="#E1D2BF" font-size="19">看特定机制和规则会带来怎样的行为差异</text>
+</g></svg>
