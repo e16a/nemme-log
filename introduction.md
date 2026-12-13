@@ -99,6 +99,7 @@ Together, these concepts establish the starting point for examining a central qu
 - [Part IV · Chapter 2 — Information and Representation](chapter-14.html)
 - [Part IV · Chapter 3 — Situated Knowledge](chapter-15.html)
 - [Part IV · Chapter 4 — Evidence Integrity](chapter-16.html)
+- [Part IV · Chapter 5 — Attention and Individuality](attention-and-individuality.html)
 
 ## Part V — Research and Engineering Boundaries
 
