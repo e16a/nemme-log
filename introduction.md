@@ -106,6 +106,8 @@ Together, these concepts establish the starting point for examining a central qu
 
 *理论边界与未来工程研究*
 
+- [Part V · Chapter 2 — Agent Memory Mechanisms: Adoption and Adaptation](agent-memory-mechanisms.html)
+
 ## Standalone Essays
 
 - [Feeling Strange](feeling-strange.html)

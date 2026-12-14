@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="412" viewBox="0 0 900 412" role="img" aria-labelledby="t d">
+<title id="t">How experience can change future operation</title><desc id="d">Existing understanding shapes what the Bot notices. New experience may alter associations, which may contribute to revised understanding. Revised understanding can influence future attention and judgement.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M1 1L6 4L1 7" fill="none" stroke="#bd9165" stroke-width="1.2"/></marker></defs>
+<rect x="1" y="1" width="898" height="410" rx="26" fill="#231b16" stroke="#574033" stroke-width="2"/>
+<g font-family="system-ui, Segoe UI, sans-serif" text-anchor="middle">
+<text x="450" y="51" fill="#f3dcc3" font-size="29" font-weight="650">How experience can change future operation</text>
+<text x="450" y="80" fill="#ceb097" font-size="17">A feedback relationship, not a fixed processing pipeline.</text>
+<g fill="#38281e" stroke="#936747"><rect x="64" y="110" width="294" height="82" rx="17"/><rect x="542" y="110" width="294" height="82" rx="17"/><rect x="542" y="282" width="294" height="82" rx="17"/><rect x="64" y="282" width="294" height="82" rx="17"/></g>
+<g fill="#f3dcc3" font-size="22" font-weight="620"><text x="211" y="158">Current understanding</text><text x="689" y="158">Attention and experience</text><text x="689" y="330">Existing associations</text><text x="211" y="330">Revised understanding</text></g>
+<g fill="none" stroke="#bd9165" stroke-width="1.7" marker-end="url(#arrow)"><path d="M367 151H532"/><path d="M689 201V272"/><path d="M532 323H367"/><path d="M211 272V201"/></g>
+<g fill="#e1a76f" font-size="15"><text x="450" y="134">shapes noticing</text><text x="753" y="240">may alter</text><text x="450" y="305">may contribute to</text><text x="314" y="228">can influence later</text><text x="314" y="249">attention and judgement</text></g>
+</g></svg>
